@@ -1,7 +1,7 @@
 const root = self.registration.scope
-const assets = new Set(["assets/index-C24ztanM.css","assets/index-DxeGTjnW.js","assets/nunito-sans-latin-BWQ3gi2K.woff2","audio/01-croce-inserita.wav","audio/02-croce-rimossa.wav","audio/03-impronta-corretta.wav","audio/04-impronta-errata.wav","audio/05-vita-persa.wav","audio/06-vittoria.wav","audio/07-sfondo-sbloccato.wav","audio/A-risveglio.wav","icon-maskable192.png","icon-maskable512.png","icon192.png","icon512.png","index.html","manifest.webmanifest","nunito-sans-OFL.txt"].map(x => new URL(x,root).href))
+const assets = new Set(["assets/index-C24ztanM.css","assets/index-DDUMrakC.js","assets/nunito-sans-latin-BWQ3gi2K.woff2","audio/01-croce-inserita.wav","audio/02-croce-rimossa.wav","audio/03-impronta-corretta.wav","audio/04-impronta-errata.wav","audio/05-vita-persa.wav","audio/06-vittoria.wav","audio/07-sfondo-sbloccato.wav","audio/A-risveglio.wav","icon-maskable192.png","icon-maskable512.png","icon192.png","icon512.png","index.html","manifest.webmanifest","nunito-sans-OFL.txt"].map(x => new URL(x,root).href))
 const prefix = 'pawzzle.dc5a:' + root + ':'
-const key = prefix + '4c808dfdcc0b6b920a731b8e23a31afadc071eeada5f383a5268eebb68379877'
+const key = prefix + 'bd22189e32aea02066b0c4cb553d9156fe7e7d638dde64131fce03a1c5627e03'
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(key).then(cache =>
     cache.addAll(Array.from(assets, url => new Request(url, {cache:'reload'})))))
